@@ -1,0 +1,1 @@
+a simple lock-free ring buffer made in C for SPSC situations for learning purposes. uses byte-level padding for the read and write pointers to make them stay in different cache lines and therefore avoid false sharing. tested using dual threads, and yet to implement atomics.
